@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BMB TECHNOLOGIES — Electronics & IT Solutions</title>
+  <meta name="description" content="BMB TECHNOLOGIES — Quality electronics, accessories and IT services in Kenya. Contact: 0113438877 | bmbkenya22@gmail.com" />
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="container">
+    <div class="nav">
+      <div class="brand">
+        <div class="logo">BMB</div>
+        <div>
+          <h1>BMB TECHNOLOGIES</h1>
+          <div class="muted">Electronics • Accessories • Repairs</div>
+        </div>
+      </div>
+      <nav class="navlinks">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="cta" href="tel:0113438877">Call 0113438877</a>
+      </nav>
+      <button class="menu-btn" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container" id="home">
+    <section class="hero">
+      <div class="hero-card">
+        <div class="kicker">BMB TECHNOLOGIES</div>
+        <h2>Your trusted electronics & IT partner in Kenya</h2>
+        <p class="lead">We supply quality laptops, phones, accessories and provide repair & IT support — fast, affordable and local. Shop in-store or contact us for bulk orders and business solutions.</p>
+        <div class="features">
+          <div class="chip">Products & Accessories</div>
+          <div class="chip">Repairs & Servicing</div>
+          <div class="chip">Bulk Orders</div>
+          <div class="chip">Warranty Support</div>
+        </div>
+
+        <div class="hero-ctas">
+          <a class="cta" href="#contact">Get in touch</a>
+          <a class="muted link" href="#products">View products →</a>
+        </div>
+
+        <div class="lead muted small">Location: Nairobi, Kenya • Email: <a href="mailto:bmbkenya22@gmail.com">bmbkenya22@gmail.com</a></div>
+      </div>
+
+      <aside class="contact-side">
+        <h3>Quick contact</h3>
+        <div class="strong">Call / WhatsApp</div>
+        <a class="accent" href="tel:0113438877">0113438877</a>
+
+        <div class="strong">Email</div>
+        <a class="accent" href="mailto:bmbkenya22@gmail.com">bmbkenya22@gmail.com</a>
+
+        <div class="muted small">Opening hours<br>Mon–Fri: 9:00 – 18:00<br>Sat: 9:00 – 13:00</div>
+      </aside>
+    </section>
+
+    <section id="services">
+      <h3>Our Services</h3>
+      <div class="grid-3">
+        <div class="card">
+          <h4>Device Repairs</h4>
+          <div class="product-img">Phone & Laptop Repairs</div>
+          <p class="muted small">Fast diagnostics, screen replacements, battery swaps and motherboard repairs with original parts where possible.</p>
+        </div>
+        <div class="card">
+          <h4>IT Support</h4>
+          <div class="product-img">Business IT</div>
+          <p class="muted small">Small business IT setup, network installation, software troubleshooting and maintenance contracts.</p>
+        </div>
+        <div class="card">
+          <h4>Products & Accessories</h4>
+          <div class="product-img">Accessories</div>
+          <p class="muted small">Laptops, phones, chargers, headsets, power banks, memory cards and more from trusted brands.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="products">
+      <h3>Featured Products</h3>
+      <div class="grid-3">
+        <div class="card">
+          <div class="row between"><strong>Smartphone X</strong><span class="price">KSH 24,999</span></div>
+          <img src="assets/product-phone.svg" alt="Smartphone" class="product-media">
+          <p class="muted small">6.5" display • 128GB • 48MP camera • 2-year warranty</p>
+          <div class="row"><a class="accent strong" href="#contact">Buy / Enquire</a></div>
+        </div>
+
+        <div class="card">
+          <div class="row between"><strong>Budget Laptop Pro</strong><span class="price">KSH 42,500</span></div>
+          <img src="assets/product-laptop.svg" alt="Laptop" class="product-media">
+          <p class="muted small">Intel i5 • 8GB RAM • 256GB SSD • Ideal for students & offices</p>
+          <div class="row"><a class="accent strong" href="#contact">Buy / Enquire</a></div>
+        </div>
+
+        <div class="card">
+          <div class="row between"><strong>Wireless Headset</strong><span class="price">KSH 3,999</span></div>
+          <img src="assets/product-headset.svg" alt="Headset" class="product-media">
+          <p class="muted small">Noise-cancelling earbuds with long battery life and built-in mic.</p>
+          <div class="row"><a class="accent strong" href="#contact">Buy / Enquire</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h3>About BMB TECHNOLOGIES</h3>
+      <div class="card">
+        <p class="muted small">BMB TECHNOLOGIES is a Nairobi-based electronics and IT service provider. We focus on reliable products, quick turnaround repairs and honest pricing. Our goal is to make technology accessible to individuals and small businesses across Kenya.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h3>Contact Us</h3>
+      <div class="contact-grid">
+        <div class="card">
+          <!-- Using Formspree free-friendly form endpoint placeholder.
+               When deployed replace ACTION_URL with your Formspree endpoint or use mailto as fallback. -->
+          <form id="contactForm" action="https://formspree.io/f/mayvlrgl" method="POST">
+            <label for="name">Your name</label>
+            <input id="name" name="name" required placeholder="Full name" />
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required placeholder="you@example.com" />
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required placeholder="What do you need?"></textarea>
+
+            <div class="row" style="gap:8px">
+              <button type="submit" class="btn">Send Message</button>
+              <a class="muted strong link" href="tel:0113438877">Or call: 0113438877</a>
+            </div>
+            <div id="formStatus" class="muted small" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <div class="card">
+          <h4>Quick info</h4>
+          <p class="muted small"><strong>Phone:</strong> <a class="accent" href="tel:0113438877">0113438877</a><br>
+          <strong>Email:</strong> <a class="accent" href="mailto:bmbkenya22@gmail.com">bmbkenya22@gmail.com</a><br>
+          <strong>Website:</strong> <a class="accent" href="https://www.bmbtechnologies.com">www.bmbtechnologies.com</a></p>
+
+          <h4 style="margin-bottom:6px">Follow us</h4>
+          <div class="row" style="gap:10px">
+            <a class="muted link" href="#" aria-label="Facebook">Facebook</a>
+            <a class="muted link" href="#" aria-label="WhatsApp">WhatsApp</a>
+            <a class="muted link" href="#" aria-label="Instagram">Instagram</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="row between wrap">
+        <div>© <strong>BMB TECHNOLOGIES</strong> — <span class="muted">All rights reserved</span></div>
+        <div class="muted small">Designed for web — Start at <a class="accent" href="https://www.bmbtechnologies.com">www.bmbtechnologies.com</a></div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
